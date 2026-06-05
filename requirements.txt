@@ -1,0 +1,8 @@
+Python	Backend
+Streamlit	User Interface
+Pandas	Read Excel Data
+LangChain	RAG Framework
+ChromaDB	Vector Database
+Sentence Transformers	Embeddings
+HuggingFace	Embedding Model
+Excel	Product Database
